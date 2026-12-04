@@ -38,6 +38,6 @@ The project demonstrates the practical application of STM32 peripherals and Embe
 Developed practical experience in STM32 peripheral configuration, hardware interfacing, interrupt-driven programming, analog signal processing and embedded software development.
 
 ## Author
-**Krishan Gautam**
+**Yuvraj**
 
-GitHub: [KrishanGautam](https://github.com/KrishanGautam)
+
